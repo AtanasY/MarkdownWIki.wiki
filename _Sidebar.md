@@ -1,6 +1,5 @@
 ![](https://github.com/AtanasY/MarkdownWIki/blob/main/wikixdd.png)
-1. Introduction
-1. Commands
+1. [Introduction](https://github.com/AtanasY/MarkdownWIki/wiki)
    * **[ver](https://github.com/AtanasY/MarkdownWIki/wiki/ver)**
    * **[hostname](https://github.com/AtanasY/MarkdownWIki/wiki/hostname)**
    * **[systeminfo](https://github.com/AtanasY/MarkdownWIki/wiki/systeminfo)**
