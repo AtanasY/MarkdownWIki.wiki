@@ -1,5 +1,4 @@
 ![](https://github.com/AtanasY/MarkdownWIki/blob/main/wikixdd.png)
-<span style="font-size:1.5em;">
 1. [Introduction](https://github.com/AtanasY/MarkdownWIki/wiki)
    * **[ver](https://github.com/AtanasY/MarkdownWIki/wiki/ver)**
    * **[hostname](https://github.com/AtanasY/MarkdownWIki/wiki/hostname)**
@@ -11,4 +10,3 @@
    * **[wmic](https://github.com/AtanasY/MarkdownWIki/wiki/wmic)**
    * **[netstat](https://github.com/AtanasY/MarkdownWIki/wiki/netstat)**
    * **[whoami](https://github.com/AtanasY/MarkdownWIki/wiki/whoami)**
-</span>
