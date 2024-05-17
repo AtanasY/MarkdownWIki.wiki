@@ -9,5 +9,5 @@
    * **[net localgroup](https://github.com/AtanasY/MarkdownWIki/wiki/net-localgroup)**
    * **[net accounts](https://github.com/AtanasY/MarkdownWIki/wiki/net-accounts)**
    * **[wmic](https://github.com/AtanasY/MarkdownWIki/wiki/wmic)**
-   * **[netstat -a](https://github.com/AtanasY/MarkdownWIki/wiki/netstat-%E2%80%90-a)**
-   * **whoami /all**
+   * **[netstat](https://github.com/AtanasY/MarkdownWIki/wiki/netstat-%E2%80%90-a)**
+   * **[whoami](https://github.com/AtanasY/MarkdownWIki/wiki/whoami)**
