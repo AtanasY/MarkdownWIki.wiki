@@ -9,4 +9,4 @@
    * **[net accounts](https://github.com/AtanasY/MarkdownWIki/wiki/net-accounts)**
    * **[wmic](https://github.com/AtanasY/MarkdownWIki/wiki/wmic)**
    * **[netstat](https://github.com/AtanasY/MarkdownWIki/wiki/netstat)**
-   * **[whoami](https://github.com/AtanasY/MarkdownWIki/wiki/whoami)**
+   * # **[whoami](https://github.com/AtanasY/MarkdownWIki/wiki/whoami)**
