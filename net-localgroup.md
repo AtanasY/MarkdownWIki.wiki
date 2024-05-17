@@ -10,10 +10,10 @@ net localgroup [<GroupName> <Name> […] {/add |  /delete} [/domain]
 # Parameters
 | Parameter     | Description   |
 | ------------- | ------------- |
-| GroupName            | Displays help at the command prompt.  |
-| /comment:"Text"            | Displays help at the command prompt.  |
-| /domain            | Displays help at the command prompt.  |
-| Name[...]            | Displays help at the command prompt.  |
-| /add            | Displays help at the command prompt.  |
-| /delete            | Displays help at the command prompt.  |
-| net help Command            | Displays help at the command prompt.  |
+| &lt;GroupName&gt;            | Specifies the name of the local group to add, expand, or delete. Used without additional parameters, **net localgroup <**GroupName> displays a list of users or global groups in a local group.  |
+| /comment:"&lt;Text&gt;"            | Adds a comment for a new or existing group. The comment can contain up to 256 characters. Enclose the text in quotation marks.  |
+| /domain            | Performs the operation on the primary domain controller of the current domain. Otherwise, the operation is performed on the local computer.  |
+| &lt;Name&gt;[...]            | Lists one or more user names or group names to add or remove from a local group.  |
+| /add            | Adds a global group name or user name to a local group. You must first establish an account for users or global groups before you can add it to a local group with this command.  |
+| /delete            | Removes a group name or user name from a local group.  |
+| net help &lt;Command&gt;            | Displays help for the specified net command.  |
