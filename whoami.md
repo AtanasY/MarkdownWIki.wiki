@@ -16,7 +16,7 @@ whoami /all [/fo <Format>] [/nh]
 | /user            | Displays the current domain and user name and the security identifier (SID).  |
 | /groups            | Displays the user groups to which the current user belongs.  |
 | /priv            | Displays the security privileges of the current user.  |
-| /fo &lt;Format&gt;            | Displays help at the command prompt.  |
+| /fo &lt;Format&gt;            | Specifies the output format with one of the following values: <ul><li>TABLE - Displays output in a table.</li><li>LIST - Displays outpout in a list.</li><li>CSV - Displays output in comma-separated values (.csv) format</li>  |
 | /all            | Displays all information in the current access token, including the current user name, security identifiers (SID), privileges, and groups that the current user belongs to.  |
 | /nh            | Specifies that the column header should not be displayed in the output. This is valid only for table and CSV formats.  |
 | /?            | Displays help at the command prompt.  |
