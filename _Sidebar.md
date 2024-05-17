@@ -1,5 +1,5 @@
 ![](https://github.com/AtanasY/MarkdownWIki/blob/main/wikixdd.png)
-<span style="font-size:0.5em;">
+<span style="font-size:1.5em;">
 1. [Introduction](https://github.com/AtanasY/MarkdownWIki/wiki)
    * **[ver](https://github.com/AtanasY/MarkdownWIki/wiki/ver)**
    * **[hostname](https://github.com/AtanasY/MarkdownWIki/wiki/hostname)**
