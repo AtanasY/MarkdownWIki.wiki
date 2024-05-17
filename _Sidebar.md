@@ -9,5 +9,5 @@
    * **net localgroup**
    * **net accounts**
    * **wmic**
-   * **netstat -a**
-   * **whoami /all**
+   * **netstat**
+   * **whoami**
