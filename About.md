@@ -1,23 +1,4 @@
 Sources:
-
- 1.
-  - 
- 2.
-  - 
- 3.
-  - 
- 4.
-  - 
- 5.
-  - 
- 6.
-  - 
- 7.
-  - 
- 8.
-  - 
- 9.
-  - 
-10.
-  - 
+ 
+https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/windows-commands
   
