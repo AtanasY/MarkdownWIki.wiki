@@ -10,3 +10,4 @@
    * ## **[wmic](https://github.com/AtanasY/MarkdownWIki/wiki/wmic)**
    * ## **[netstat](https://github.com/AtanasY/MarkdownWIki/wiki/netstat)**
    * ## **[whoami](https://github.com/AtanasY/MarkdownWIki/wiki/whoami)**
+   * ## **[About](https://github.com/AtanasY/MarkdownWIki/wiki/About)**
